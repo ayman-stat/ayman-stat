@@ -211,6 +211,211 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
+    "id": "cvm-case-study",
+    "title": "Customer Value Intelligence",
+    "description": "Customer lifecycle analysis, churn prediction, randomized email experimentation and uplift policy evaluation on two independent public datasets.",
+    "category": "Customer Intelligence",
+    "technologies": [
+      "Python",
+      "LightGBM",
+      "Uplift Modelling",
+      "Experimentation",
+      "Power BI",
+      "Microsoft DAX"
+    ],
+    "status": "Public data science case study",
+    "url": "https://github.com/ayman-stat/powerbi-cvm-experiments",
+    "results": [
+      {
+        "metric": "Logistic holdout AUC",
+        "value": "0.770"
+      },
+      {
+        "metric": "Report benchmark AUC",
+        "value": "0.761"
+      },
+      {
+        "metric": "Randomized customers",
+        "value": "64K"
+      }
+    ],
+    "details": [
+      "Compares churn models using temporal holdouts and seasonal calibration.",
+      "Evaluates email targeting policies with uncertainty; personalization shows no clear incremental advantage over the blanket offer.",
+      "Includes research notebooks, model card, architecture and tested evaluation utilities."
+    ]
+  },
+  {
+    "id": "telecom-case-study",
+    "title": "Telecom Retention Optimization",
+    "description": "Subscriber churn scoring, probability calibration and retention-budget scenarios using historical Cell2Cell data.",
+    "category": "Customer Intelligence",
+    "technologies": [
+      "Python",
+      "LightGBM",
+      "Calibration",
+      "Expected Value",
+      "Power BI"
+    ],
+    "status": "Public data science case study",
+    "url": "https://github.com/ayman-stat/powerbi-telecom-churn-value",
+    "results": [
+      {
+        "metric": "Subscribers",
+        "value": "51K"
+      },
+      {
+        "metric": "Challenger AUC",
+        "value": "0.682"
+      },
+      {
+        "metric": "Revenue at risk captured, top 30%",
+        "value": "58%"
+      }
+    ],
+    "details": [
+      "Compares churn ranking with revenue-at-risk ranking.",
+      "Distinguishes oversampled churn prevalence from an illustrative population assumption.",
+      "Uses offline retention economics; save-rate assumptions require randomized validation."
+    ]
+  },
+  {
+    "id": "risk-case-study",
+    "title": "Credit Risk & Fraud Analytics",
+    "description": "Behavioural probability-of-default scorecards and forward-in-time fraud review modelling on distinct historical datasets.",
+    "category": "Risk Analytics",
+    "technologies": [
+      "Python",
+      "LightGBM",
+      "WoE",
+      "Scorecards",
+      "Power BI"
+    ],
+    "status": "Public data science case study",
+    "url": "https://github.com/ayman-stat/powerbi-card-portfolio-risk",
+    "results": [
+      {
+        "metric": "Cardholders",
+        "value": "30K"
+      },
+      {
+        "metric": "Transactions",
+        "value": "284K"
+      },
+      {
+        "metric": "Fraud challenger PR AUC",
+        "value": "0.790"
+      }
+    ],
+    "details": [
+      "Compares a WoE scorecard with gradient boosting and monotone constraints.",
+      "Evaluates calibration, subgroup diagnostics and review capacity.",
+      "Separates detection metrics from prevention and simulated financial value."
+    ]
+  },
+  {
+    "id": "retail-case-study",
+    "title": "Retail Demand Forecasting",
+    "description": "Six-week store-level sales forecasting, promotion analysis and competitor event studies using Rossmann historical data.",
+    "category": "Forecasting & Causal Analysis",
+    "technologies": [
+      "Python",
+      "LightGBM",
+      "Time Series",
+      "Fixed Effects",
+      "Power BI"
+    ],
+    "status": "Public data science case study",
+    "url": "https://github.com/ayman-stat/powerbi-retail-network",
+    "results": [
+      {
+        "metric": "Stores",
+        "value": "1,115"
+      },
+      {
+        "metric": "Store-days",
+        "value": "1.02M"
+      },
+      {
+        "metric": "Holdout MAPE",
+        "value": "7.9%"
+      }
+    ],
+    "details": [
+      "Compares baselines and challengers using rolling-origin evaluation.",
+      "Investigates promotions and competition with observational designs.",
+      "Documents uncertainty and assumptions before staffing or inventory decisions."
+    ]
+  },
+  {
+    "id": "bank-case-study",
+    "title": "Bank Campaign Optimization",
+    "description": "Historical response propensity modelling and contact-policy scenarios with temporal validation on UCI Bank Marketing data.",
+    "category": "Marketing Analytics",
+    "technologies": [
+      "Python",
+      "Logistic Regression",
+      "LightGBM",
+      "Temporal Validation",
+      "Power BI"
+    ],
+    "status": "Public data science case study",
+    "url": "https://github.com/ayman-stat/powerbi-bank-campaign-strategy",
+    "results": [
+      {
+        "metric": "Historical contacts",
+        "value": "41K"
+      },
+      {
+        "metric": "Logistic holdout AUC",
+        "value": "0.751"
+      },
+      {
+        "metric": "Temporal LightGBM AUC",
+        "value": "0.721"
+      }
+    ],
+    "details": [
+      "Examines the gap between random and time-ordered evaluation.",
+      "Excludes post-call duration from targeting features.",
+      "Uses retrospective contact-policy scenarios; prospective experiments are needed for causal decisions."
+    ]
+  },
+  {
+    "id": "marketplace-case-study",
+    "title": "E-commerce Marketplace Intelligence",
+    "description": "Delivery risk prediction at checkout, model drift investigation and promise-date policy scenarios using Olist data.",
+    "category": "Applied Machine Learning",
+    "technologies": [
+      "Python",
+      "Model Drift",
+      "Temporal Validation",
+      "Policy Simulation",
+      "Power BI"
+    ],
+    "status": "Public data science case study",
+    "url": "https://github.com/ayman-stat/powerbi-olist-marketplace",
+    "results": [
+      {
+        "metric": "Historical orders",
+        "value": "~100K"
+      },
+      {
+        "metric": "Initial test AUC",
+        "value": "0.600"
+      },
+      {
+        "metric": "Exploratory blend AUC",
+        "value": "0.760"
+      }
+    ],
+    "details": [
+      "Investigates the original model failure during changes in promised delivery times.",
+      "Uses a post-test rule/model blend, explicitly labelled exploratory.",
+      "Simulates promise-date adjustments rather than claiming realized delivery improvements."
+    ]
+  },
+  {
     id: 'churn',
     title: 'Customer Churn Prediction & Retention Analytics',
     description:
@@ -234,11 +439,10 @@ export const projects: Project[] = [
     id: 'data-engineering',
     title: 'Real-Time E-Commerce Data Engineering Pipeline',
     description:
-      'Public data engineering project using Kafka, PySpark Structured Streaming, a three-layer lakehouse layout, MongoDB, Power BI planning, and forecasting.',
+      'Data engineering project using Kafka, PySpark Structured Streaming, a three-layer lakehouse layout, MongoDB, Power BI planning, and forecasting.',
     category: 'Data Engineering',
     technologies: ['Kafka', 'PySpark', 'MongoDB', 'Docker', 'Power BI', 'scikit-learn'],
-    status: 'Public portfolio project',
-    url: 'https://github.com/ayman-stat/Data-Engineering--DEPI',
+    status: 'Portfolio project — source private',
     results: [
       { metric: 'Architecture', value: 'Kafka + Spark' },
       { metric: 'Pipeline layers', value: '3 layers' },
@@ -258,9 +462,8 @@ export const projects: Project[] = [
       'Live senior-level ML product demo for churn prediction, retention prioritization, executive value scenarios, customer scoring, and governance-aware decision support.',
     category: 'Customer Intelligence',
     technologies: ['Streamlit', 'Python', 'scikit-learn', 'Plotly', 'Model Governance', 'MLOps Readiness'],
-    status: 'Live public ML app',
+    status: 'ML app — source private',
     demoUrl: 'https://ayman-stat-customer-churn-intelligence-streamlit-app-bnhaiu.streamlit.app/',
-    url: 'https://github.com/ayman-stat/customer-churn-intelligence-streamlit',
     results: [
       { metric: 'Live demo', value: 'Streamlit' },
       { metric: 'Decision layer', value: 'ROI view' },
@@ -282,7 +485,6 @@ export const projects: Project[] = [
     technologies: ['Streamlit', 'Python', 'scikit-learn', 'Plotly', 'Model Governance', 'Threshold Policy'],
     status: 'Live public ML app',
     demoUrl: 'https://ayman-stat-mushroom-safety-classifier-streamlit-app-jeedwt.streamlit.app/',
-    url: 'https://github.com/ayman-stat/mushroom-safety-classifier-streamlit',
     results: [
       { metric: 'Live demo', value: 'Streamlit' },
       { metric: 'Risk lens', value: 'False-safe' },
@@ -299,11 +501,10 @@ export const projects: Project[] = [
     id: 'bedrock',
     title: 'AWS Bedrock GenAI & AI Agents Labs',
     description:
-      'Public learning lab for the AWS Generative AI and AI Agents with Amazon Bedrock Professional Certificate, with runnable Boto3 examples.',
+      'Learning lab for the AWS Generative AI and AI Agents with Amazon Bedrock Professional Certificate, with runnable Boto3 examples.',
     category: 'Generative AI',
     technologies: ['AWS Bedrock', 'Boto3', 'Amazon Nova', 'Prompt Engineering', 'Responsible AI'],
-    status: 'In progress learning lab',
-    url: 'https://github.com/ayman-stat/aws-bedrock-genai-agents-labs',
+    status: 'In-progress learning lab — source private',
     results: [
       { metric: 'Lab', value: 'Invoke FM' },
       { metric: 'API', value: 'Converse' },
