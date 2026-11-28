@@ -1,49 +1,75 @@
 # Mohamed Ayman
 
-**Senior Data Scientist | Applied Machine Learning, Customer Intelligence, Causal Inference & Decision Science**
+**Senior Data Scientist | Applied Machine Learning · Customer Intelligence · Decision Science**
 
-I build the systems that decide which customer gets which offer, and prove each one against a holdout. Five years across fitness, healthcare diagnostics, telecom and banking, shipped as governed data products. Currently Senior Data Scientist at Leejam Sports (Saudi Arabia), working remotely from Cairo.
+I connect predictive models, experiments and governed analytics to business decisions. My work spans fitness, healthcare diagnostics, telecom and banking, with a focus on customer retention, segmentation, next-best offer and measurable incremental impact.
 
-- **Retention engine:** 260 personalised-offer programs, each judged on incremental lift against a control group; about SAR 20M a month.
-- **Member 360 on Microsoft Fabric:** 80+ features behind churn scoring, segmentation, next-best-offer and target/control assignment.
-- **ML segmentation at IDH:** replaced rule-based campaign lists; monthly campaign impact from about EGP 10M to EGP 40M in three months.
+[Portfolio website](https://mohamedaymanstat.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohamed-ghareb/) · [Upwork](https://www.upwork.com/freelancers/~014329e93fb9620b00) · [Email](mailto:mohammed.ayman.stat@gmail.com)
 
-Employer work stays private. The projects below are public, built on real open data, and generated from code you can read.
+## Professional experience
 
-## Data science case studies
+Currently Senior Data Scientist at Leejam Sports (Saudi Arabia), working remotely from Cairo.
 
-Six independent public-data case studies spanning customer intelligence, financial risk, forecasting and decision optimization. Python research notebooks compare models, examine uncertainty and evaluate business policies; Power BI reports communicate the results through code-generated semantic models. The repositories include model cards, tests and CI workflows. These are portfolio implementations, not client deployments.
+| Workstream | Scope and reported business impact |
+| :--- | :--- |
+| Retention engine | 260 personalized-offer programs evaluated against controls; about SAR 20M monthly impact as reported in my professional portfolio. |
+| Member 360 / Microsoft Fabric | 80+ features supporting churn scoring, segmentation, next-best offer and target/control assignment. |
+| ML segmentation / IDH | Replaced rule-based campaign lists; reported monthly campaign impact increased from about EGP 10M to EGP 40M in three months. |
 
-| Project | What the notebooks do | What they found | |
-|---|---|---|---|
-| [CVM Command Centre](https://github.com/ayman-stat/powerbi-cvm-experiments) | Churn model, A/B readout, uplift and policy evaluation | Champion/challenger: a regularised logistic model beats the report's churn benchmark (AUC 0.770 vs 0.761), and personalising the e-mail adds nothing measurable. | [notebooks](https://github.com/ayman-stat/powerbi-cvm-experiments/tree/main/ds) |
-| [Telecom Churn & Subscriber Value](https://github.com/ayman-stat/powerbi-telecom-churn-value) | Churn model, calibration for over-sampled data, retention economics | Under an illustrative 2% monthly churn assumption the default $25 offer loses about $80K; a $5 offer aimed at positive expected value pays. | [notebooks](https://github.com/ayman-stat/powerbi-telecom-churn-value/tree/main/ds) |
-| [Card Portfolio & Risk](https://github.com/ayman-stat/powerbi-card-portfolio-risk) | WoE scorecard vs monotone GBM, fairness, fraud model tested forward in time | A monotone LightGBM matches the report PD benchmark (0.778 vs 0.776) with subgroup fairness diagnostics; an unweighted fraud model lifts PR AUC from 0.74 to 0.79. | [notebooks](https://github.com/ayman-stat/powerbi-card-portfolio-risk/tree/main/ds) |
-| [Retail Network Performance](https://github.com/ayman-stat/powerbi-retail-network) | Rolling-origin forecast with intervals, fixed-effects promotions, competitor event study | With fixed effects, promotions are associated with 39% higher sales (95% CI 37-41%); estimated sales declines are 16% within 500 m of a competitor opening and under 2% beyond 5 km. | [notebooks](https://github.com/ayman-stat/powerbi-retail-network/tree/main/ds) |
-| [Retail Bank Campaign Strategy](https://github.com/ayman-stat/powerbi-bank-campaign-strategy) | Propensity model, random vs out-of-time validation, contact-policy economics | Random cross-validation claims AUC 0.80; on later months it is 0.72. Keep the call cap and use the score to order calls, not to cut clients. | [notebooks](https://github.com/ayman-stat/powerbi-bank-campaign-strategy/tree/main/ds) |
-| [Olist Marketplace Performance](https://github.com/ayman-stat/powerbi-olist-marketplace) | Late-delivery risk at checkout, drift diagnosis, promise-padding policy | The first late-delivery model collapsed when promise rules changed (AUC 0.60); a rule-plus-model blend holds 0.76, and offline promise-date simulations explore the trade-off between promise length and lateness. | [notebooks](https://github.com/ayman-stat/powerbi-olist-marketplace/tree/main/ds) |
+Employer results above are professional experience, not metrics from the public projects below. Client data, proprietary implementations and confidential details are not published here.
 
-The semantic models (TMDL) and reports (PBIR) are generated by Python, so every measure and visual is reviewable in a diff.
+## Selected public case studies
 
-## Technical leadership approach
+Six independent projects using public datasets. Each pairs a code-generated Power BI report with Python research, feature engineering, validation, decision analysis, a model card and automated tests. Click a preview to explore the repository.
 
-- **Decision framing:** translate commercial objectives into measurable model and policy acceptance criteria.
-- **Scientific assurance:** compare simple baselines, evaluate on appropriate holdouts, quantify uncertainty, and distinguish prediction from causal impact.
-- **Engineering ownership:** separate research from reporting artifacts, use code review and regression tests, and document release and monitoring requirements.
-- **Stakeholder communication:** present trade-offs and limitations alongside recommendations; keep client work and public case studies separate.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-cvm-experiments"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-cvm-experiments/main/docs/img/01-base-health.png" alt="Customer Value Intelligence report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-cvm-experiments">Customer Value Intelligence</a></strong><br><sub>Customer intelligence · experimentation</sub><p>0.770 logistic AUC vs 0.761 report benchmark; personalized email does not show a clear incremental advantage over the blanket offer.</p><a href="https://github.com/ayman-stat/powerbi-cvm-experiments/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-cvm-experiments/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-cvm-experiments/blob/main/docs/architecture.md">Architecture</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-telecom-churn-value"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-telecom-churn-value/main/docs/img/01-subscriber-base.png" alt="Telecom Retention Optimization report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-telecom-churn-value">Telecom Retention Optimization</a></strong><br><sub>Churn · decision economics</sub><p>0.682 challenger AUC; a $25 retention offer loses money under an illustrative 2% monthly churn assumption.</p><a href="https://github.com/ayman-stat/powerbi-telecom-churn-value/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-telecom-churn-value/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-telecom-churn-value/blob/main/docs/architecture.md">Architecture</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-card-portfolio-risk/main/docs/img/01-portfolio.png" alt="Credit Risk & Fraud Analytics report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk">Credit Risk & Fraud Analytics</a></strong><br><sub>Risk · fraud · model governance</sub><p>Fraud challenger average precision 0.790 vs 0.742; monotone PD model matches the existing benchmark.</p><a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk/blob/main/docs/architecture.md">Architecture</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-retail-network"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-retail-network/main/docs/img/01-network-overview.png" alt="Retail Demand Forecasting report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-retail-network">Retail Demand Forecasting</a></strong><br><sub>Forecasting · causal analysis</sub><p>7.9% holdout MAPE; retain the simpler existing forecast champion after rolling-origin comparison.</p><a href="https://github.com/ayman-stat/powerbi-retail-network/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-retail-network/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-retail-network/blob/main/docs/architecture.md">Architecture</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-bank-campaign-strategy/main/docs/img/01-campaign-overview.png" alt="Bank Campaign Optimization report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy">Bank Campaign Optimization</a></strong><br><sub>Propensity · temporal validation</sub><p>Random vs temporal LightGBM AUC 0.80 vs 0.72; use scores to prioritize calls and test policy changes.</p><a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy/blob/main/docs/architecture.md">Architecture</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-olist-marketplace"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-olist-marketplace/main/docs/img/01-executive-summary.png" alt="E-commerce Marketplace Intelligence report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-olist-marketplace">E-commerce Marketplace Intelligence</a></strong><br><sub>Model drift · delivery risk</sub><p>Initial model test AUC 0.60; post-test exploratory blend AUC 0.76; prospective validation needed.</p><a href="https://github.com/ayman-stat/powerbi-olist-marketplace/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-olist-marketplace/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-olist-marketplace/blob/main/docs/architecture.md">Architecture</a></td>
+</tr>
+</table>
 
-## How I work
+## Areas of expertise
 
-- **Start from the decision.** Every model answers who to contact, what to offer, or where to open.
-- **Prove it against a holdout.** Campaigns run as A/B tests; results are judged on incremental lift.
-- **Define it once.** KPIs live in one governed semantic layer that reports, models and AI assistants all share.
+| Discipline | Methods and tools |
+| :--- | :--- |
+| Applied machine learning | Python, scikit-learn, LightGBM, Optuna, SHAP, classification, forecasting, calibration, feature engineering |
+| Statistics and experimentation | R, statsmodels, A/B testing, uplift modelling, causal inference, fixed effects, difference-in-differences |
+| Customer decision science | Churn, segmentation, lifecycle analytics, expected-value targeting, next-best offer, retention economics |
+| Analytics engineering | SQL, Microsoft Fabric, Power Query, Power BI, DAX, PBIP, TMDL, PBIR, governed semantic models |
+| Applied AI | Amazon Bedrock knowledge bases and Claude-based assistants grounded in governed KPIs |
+| Engineering assurance | Git, regression tests, CI, reproducibility, model cards, architecture documentation |
 
-## Toolbox
+## How I approach data science
 
-**Modelling:** Python, scikit-learn, LightGBM, Optuna, SHAP, statsmodels; uplift and causal inference (DiD, fixed effects), A/B testing, scorecards, forecasting, R, SQL  
-**BI and data:** Power BI (DAX, calculation groups, field parameters, PBIP/TMDL), Microsoft Fabric, Power Query, SQL Server  
-**AI:** Amazon Bedrock knowledge bases and Claude-based assistants grounded in governed KPIs
+- **Frame the decision:** define the intervention, target population, success metric and operational constraints.
+- **Validate the evidence:** check leakage, compare baselines, choose realistic holdouts, quantify uncertainty and separate prediction from causal impact.
+- **Translate models into decisions:** consider calibration, capacity, cost, trade-offs and prospective experimentation.
+- **Design for maintainability:** keep research code reviewable, document semantic definitions, test critical logic and specify release gates.
+- **Communicate responsibly:** present findings, assumptions, failure modes and limitations alongside recommendations.
 
-## Contact
+## Repository guide
 
-[Portfolio](https://mohamedaymanstat.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohamed-ghareb/) · [Upwork](https://www.upwork.com/freelancers/~014329e93fb9620b00) · [Email](mailto:mohammed.ayman.stat@gmail.com)
+The public analytics projects share a common structure:
+
+| Path | Purpose |
+| :--- | :--- |
+| `etl/` | Data preparation and derived report tables |
+| `ds/` | Research notebooks, feature modules, metrics, figures and model cards |
+| `build/` | Code-generated Power BI semantic models and reports |
+| `docs/` | Architecture and report previews |
+| `tests/` and `.github/workflows/` | Synthetic-data regression checks and CI |
+
+The projects are historical public-data analyses, not deployed client solutions. The notebooks document results and challengers; the report retains its published benchmarks. Full raw-data reproduction and desktop report validation are separate from CI.
+
+---
+
+[Visit my portfolio](https://mohamedaymanstat.vercel.app) · [Connect on LinkedIn](https://www.linkedin.com/in/mohamed-ghareb/)
