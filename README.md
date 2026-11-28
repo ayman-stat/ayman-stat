@@ -1,6 +1,6 @@
 # Mohamed Ayman
 
-**Senior Data Scientist · customer value management, churn and experimentation · Power BI and Microsoft Fabric**
+**Senior Data Scientist | Applied Machine Learning, Customer Intelligence, Causal Inference & Decision Science**
 
 I build the systems that decide which customer gets which offer, and prove each one against a holdout. Five years across fitness, healthcare diagnostics, telecom and banking, shipped as governed data products. Currently Senior Data Scientist at Leejam Sports (Saudi Arabia), working remotely from Cairo.
 
@@ -12,18 +12,25 @@ Employer work stays private. The projects below are public, built on real open d
 
 ## Data science case studies
 
-Six end-to-end projects on real public data. Each runs the full cycle in notebooks (data audit and EDA, out-of-time validation against baselines and a tuned challenger, calibration, SHAP, the business decision and a model card), then ships a Power BI report with its own design. Every published number is reproduced and asserted in code; unit tests run in CI.
+Six independent public-data case studies spanning customer intelligence, financial risk, forecasting and decision optimization. Python research notebooks compare models, examine uncertainty and evaluate business policies; Power BI reports communicate the results through code-generated semantic models. The repositories include model cards, tests and CI workflows. These are portfolio implementations, not client deployments.
 
 | Project | What the notebooks do | What they found | |
 |---|---|---|---|
-| [CVM Command Centre](https://github.com/ayman-stat/powerbi-cvm-experiments) | Churn model, A/B readout, uplift and policy evaluation | Champion/challenger: a regularised logistic model beats the production churn model (AUC 0.770 vs 0.761), and personalising the e-mail adds nothing measurable. | [notebooks](https://github.com/ayman-stat/powerbi-cvm-experiments/tree/main/ds) |
-| [Telecom Churn & Subscriber Value](https://github.com/ayman-stat/powerbi-telecom-churn-value) | Churn model, calibration for over-sampled data, retention economics | On a realistic 2% monthly churn base the default $25 offer loses about $80K; a $5 offer aimed at positive expected value pays. | [notebooks](https://github.com/ayman-stat/powerbi-telecom-churn-value/tree/main/ds) |
-| [Card Portfolio & Risk](https://github.com/ayman-stat/powerbi-card-portfolio-risk) | WoE scorecard vs monotone GBM, fairness, fraud model tested forward in time | A monotone LightGBM ties the production PD model (0.778 vs 0.776) and passes the four-fifths fairness test; an unweighted fraud model lifts PR AUC from 0.74 to 0.79. | [notebooks](https://github.com/ayman-stat/powerbi-card-portfolio-risk/tree/main/ds) |
-| [Retail Network Performance](https://github.com/ayman-stat/powerbi-retail-network) | Rolling-origin forecast with intervals, fixed-effects promotions, competitor event study | With fixed effects, promotions add 39% (95% CI 37-41%); a competitor costs 16% of sales within 500 m and under 2% beyond 5 km. | [notebooks](https://github.com/ayman-stat/powerbi-retail-network/tree/main/ds) |
+| [CVM Command Centre](https://github.com/ayman-stat/powerbi-cvm-experiments) | Churn model, A/B readout, uplift and policy evaluation | Champion/challenger: a regularised logistic model beats the report's churn benchmark (AUC 0.770 vs 0.761), and personalising the e-mail adds nothing measurable. | [notebooks](https://github.com/ayman-stat/powerbi-cvm-experiments/tree/main/ds) |
+| [Telecom Churn & Subscriber Value](https://github.com/ayman-stat/powerbi-telecom-churn-value) | Churn model, calibration for over-sampled data, retention economics | Under an illustrative 2% monthly churn assumption the default $25 offer loses about $80K; a $5 offer aimed at positive expected value pays. | [notebooks](https://github.com/ayman-stat/powerbi-telecom-churn-value/tree/main/ds) |
+| [Card Portfolio & Risk](https://github.com/ayman-stat/powerbi-card-portfolio-risk) | WoE scorecard vs monotone GBM, fairness, fraud model tested forward in time | A monotone LightGBM matches the report PD benchmark (0.778 vs 0.776) with subgroup fairness diagnostics; an unweighted fraud model lifts PR AUC from 0.74 to 0.79. | [notebooks](https://github.com/ayman-stat/powerbi-card-portfolio-risk/tree/main/ds) |
+| [Retail Network Performance](https://github.com/ayman-stat/powerbi-retail-network) | Rolling-origin forecast with intervals, fixed-effects promotions, competitor event study | With fixed effects, promotions are associated with 39% higher sales (95% CI 37-41%); estimated sales declines are 16% within 500 m of a competitor opening and under 2% beyond 5 km. | [notebooks](https://github.com/ayman-stat/powerbi-retail-network/tree/main/ds) |
 | [Retail Bank Campaign Strategy](https://github.com/ayman-stat/powerbi-bank-campaign-strategy) | Propensity model, random vs out-of-time validation, contact-policy economics | Random cross-validation claims AUC 0.80; on later months it is 0.72. Keep the call cap and use the score to order calls, not to cut clients. | [notebooks](https://github.com/ayman-stat/powerbi-bank-campaign-strategy/tree/main/ds) |
-| [Olist Marketplace Performance](https://github.com/ayman-stat/powerbi-olist-marketplace) | Late-delivery risk at checkout, drift diagnosis, promise-padding policy | The first late-delivery model collapsed when promise rules changed (AUC 0.60); a rule-plus-model blend holds 0.76, and a 3-day pad on the riskiest 10% avoids 12% of late orders. | [notebooks](https://github.com/ayman-stat/powerbi-olist-marketplace/tree/main/ds) |
+| [Olist Marketplace Performance](https://github.com/ayman-stat/powerbi-olist-marketplace) | Late-delivery risk at checkout, drift diagnosis, promise-padding policy | The first late-delivery model collapsed when promise rules changed (AUC 0.60); a rule-plus-model blend holds 0.76, and offline promise-date simulations explore the trade-off between promise length and lateness. | [notebooks](https://github.com/ayman-stat/powerbi-olist-marketplace/tree/main/ds) |
 
 The semantic models (TMDL) and reports (PBIR) are generated by Python, so every measure and visual is reviewable in a diff.
+
+## Technical leadership approach
+
+- **Decision framing:** translate commercial objectives into measurable model and policy acceptance criteria.
+- **Scientific assurance:** compare simple baselines, evaluate on appropriate holdouts, quantify uncertainty, and distinguish prediction from causal impact.
+- **Engineering ownership:** separate research from reporting artifacts, use code review and regression tests, and document release and monitoring requirements.
+- **Stakeholder communication:** present trade-offs and limitations alongside recommendations; keep client work and public case studies separate.
 
 ## How I work
 
