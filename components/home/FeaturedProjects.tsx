@@ -21,12 +21,12 @@ export default function FeaturedProjects() {
             Selected <GradientText>Use Cases</GradientText>
           </h2>
           <p className="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto">
-            Public portfolio work and carefully described confidential business projects.
+            Six public-data case studies with research code, validated results and decision-focused dashboards.
           </p>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-          {projects.map((project, index) => (
+          {projects.filter((project) => project.status === 'Public data science case study').map((project, index) => (
             <motion.div
               key={project.id}
               className="group relative"
