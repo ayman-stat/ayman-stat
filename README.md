@@ -1,10 +1,10 @@
 # Mohamed Ayman
 
-**Senior Data Scientist | Applied Machine Learning · Customer Intelligence · Decision Science**
+**Senior Data Scientist · Customer Analytics · Experimentation · Applied Statistics**
 
-I connect predictive models, experiments and governed analytics to business decisions. My work spans fitness, healthcare diagnostics, telecom and banking, with a focus on customer retention, segmentation, next-best offer and measurable incremental impact.
+Decisions measured against a holdout, not assumed. I connect predictive models, experiments and governed analytics to business decisions. My work spans fitness, healthcare diagnostics, telecom and banking, with a focus on customer retention, segmentation, next-best offer and measurable incremental impact.
 
-[Portfolio website](https://mohamedaymanstat.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohamed-ghareb/) · [Upwork](https://www.upwork.com/freelancers/~014329e93fb9620b00) · [Email](mailto:mohammed.ayman.stat@gmail.com)
+[Portfolio website](https://mohamedaymanstat.vercel.app) · [CV (PDF)](https://mohamedaymanstat.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mohamed-ghareb/) · [Upwork](https://www.upwork.com/freelancers/~014329e93fb9620b00) · [Email](mailto:mohammed.ayman.stat@gmail.com)
 
 ## Professional experience
 
@@ -12,11 +12,19 @@ Currently Senior Data Scientist at Leejam Sports (Saudi Arabia), working remotel
 
 | Workstream | Scope and reported business impact |
 | :--- | :--- |
-| Retention engine | 260 personalized-offer programs evaluated against controls; about SAR 20M monthly impact as reported in my professional portfolio. |
+| Retention engine | 260 personalized-offer programs, each judged on incremental lift against a holdout group; about SAR 20M a month in program revenue (total revenue of the programs, not the incremental lift). |
 | Member 360 / Microsoft Fabric | 80+ features supporting churn scoring, segmentation, next-best offer and target/control assignment. |
-| ML segmentation / IDH | Replaced rule-based campaign lists; reported monthly campaign impact increased from about EGP 10M to EGP 40M in three months. |
+| ML segmentation / IDH | Replaced rule-based campaign lists; monthly campaign impact grew from about EGP 10M to about EGP 40M in three months. |
 
 Employer results above are professional experience, not metrics from the public projects below. Client data, proprietary implementations and confidential details are not published here.
+
+## Three ways to work with me
+
+| | What | Where to start |
+| :--- | :--- | :--- |
+| **Full-time** | Senior or lead data science roles in customer analytics, CVM, experimentation or decision science. Remote, or relocating to Saudi Arabia, the UAE or Qatar. | [CV (PDF)](https://mohamedaymanstat.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mohamed-ghareb/) |
+| **Part-time contract** | 10-20 hours a week (Cairo evenings, with Gulf overlap) for analytics, experiment design or statistical review, without a full-time hire. | [Email](mailto:mohammed.ayman.stat@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-ghareb/) |
+| **Scoped project** | Customer analytics audits, Power BI builds, and research statistics (methodology review and defensible analysis). | [Freelance projects](https://mohamedaymanstat.vercel.app/freelance) · [Upwork](https://www.upwork.com/freelancers/~014329e93fb9620b00) |
 
 ## Selected public case studies
 
@@ -29,11 +37,11 @@ Six independent projects using public datasets. Each pairs a code-generated Powe
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-card-portfolio-risk/main/docs/img/01-portfolio.png" alt="Credit Risk & Fraud Analytics report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk">Credit Risk & Fraud Analytics</a></strong><br><sub>Risk · fraud · model governance</sub><p>Fraud challenger average precision 0.790 vs 0.742; monotone PD model matches the existing benchmark.</p><a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-card-portfolio-risk/blob/main/docs/architecture.md">Architecture</a></td>
-<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-retail-network"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-retail-network/main/docs/img/01-network-overview.png" alt="Retail Demand Forecasting report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-retail-network">Retail Demand Forecasting</a></strong><br><sub>Forecasting · causal analysis</sub><p>7.9% holdout MAPE; retain the simpler existing forecast champion after rolling-origin comparison.</p><a href="https://github.com/ayman-stat/powerbi-retail-network/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-retail-network/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-retail-network/blob/main/docs/architecture.md">Architecture</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-retail-network"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-retail-network/main/docs/img/01-network-overview.png" alt="Retail Demand Forecasting report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-retail-network">Retail Demand Forecasting</a></strong><br><sub>Forecasting · causal analysis</sub><p>7.9% holdout MAPE vs 11.0% for a naive rule; keep the existing forecast champion after a rolling-origin comparison.</p><a href="https://github.com/ayman-stat/powerbi-retail-network/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-retail-network/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-retail-network/blob/main/docs/architecture.md">Architecture</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-bank-campaign-strategy/main/docs/img/01-campaign-overview.png" alt="Bank Campaign Optimization report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy">Bank Campaign Optimization</a></strong><br><sub>Propensity · temporal validation</sub><p>Random vs temporal LightGBM AUC 0.80 vs 0.72; use scores to prioritize calls and test policy changes.</p><a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy/blob/main/docs/architecture.md">Architecture</a></td>
-<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-olist-marketplace"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-olist-marketplace/main/docs/img/01-executive-summary.png" alt="E-commerce Marketplace Intelligence report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-olist-marketplace">E-commerce Marketplace Intelligence</a></strong><br><sub>Model drift · delivery risk</sub><p>Initial model test AUC 0.60; post-test exploratory blend AUC 0.76; prospective validation needed.</p><a href="https://github.com/ayman-stat/powerbi-olist-marketplace/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-olist-marketplace/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-olist-marketplace/blob/main/docs/architecture.md">Architecture</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-bank-campaign-strategy/main/docs/img/01-campaign-overview.png" alt="Bank Campaign Optimization report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy">Bank Campaign Optimization</a></strong><br><sub>Propensity · temporal validation</sub><p>LightGBM AUC 0.80 on a random split falls to 0.72 on a temporal split; use scores to order calls and test policy changes prospectively.</p><a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-bank-campaign-strategy/blob/main/docs/architecture.md">Architecture</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ayman-stat/powerbi-olist-marketplace"><img src="https://raw.githubusercontent.com/ayman-stat/powerbi-olist-marketplace/main/docs/img/01-executive-summary.png" alt="E-commerce Marketplace Intelligence report preview" width="100%"></a><br><strong><a href="https://github.com/ayman-stat/powerbi-olist-marketplace">E-commerce Marketplace Intelligence</a></strong><br><sub>Model drift · delivery risk</sub><p>Pre-registered model test AUC 0.60; exploratory post-test blend AUC 0.76; prospective validation needed.</p><a href="https://github.com/ayman-stat/powerbi-olist-marketplace/tree/main/ds">Research</a> · <a href="https://github.com/ayman-stat/powerbi-olist-marketplace/blob/main/ds/model_card.md">Model card</a> · <a href="https://github.com/ayman-stat/powerbi-olist-marketplace/blob/main/docs/architecture.md">Architecture</a></td>
 </tr>
 </table>
 
@@ -72,4 +80,4 @@ The projects are historical public-data analyses, not deployed client solutions.
 
 ---
 
-[Visit my portfolio](https://mohamedaymanstat.vercel.app) · [Connect on LinkedIn](https://www.linkedin.com/in/mohamed-ghareb/)
+[Visit my portfolio](https://mohamedaymanstat.vercel.app) · [Download my CV](https://mohamedaymanstat.vercel.app/resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/mohamed-ghareb/)
