@@ -12,7 +12,7 @@ Currently Senior Data Scientist at Leejam Sports (Saudi Arabia), working remotel
 
 | Workstream | Scope and reported business impact |
 | :--- | :--- |
-| Retention engine | 260 personalized-offer programs, each judged on incremental lift against a holdout group; about SAR 20M a month in program revenue (total revenue of the programs, not the incremental lift). |
+| Retention engine | 260 personalized-offer programs, each judged on incremental lift against a holdout group. |
 | Member 360 / Microsoft Fabric | 80+ features supporting churn scoring, segmentation, next-best offer and target/control assignment. |
 | ML segmentation / IDH | Replaced rule-based campaign lists; monthly campaign impact grew from about EGP 10M to about EGP 40M in three months. |
 
