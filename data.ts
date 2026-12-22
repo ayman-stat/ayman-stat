@@ -224,7 +224,7 @@ export const projects: Project[] = [
       "Microsoft DAX"
     ],
     "status": "Public data science case study",
-    "url": "https://github.com/ayman-stat/powerbi-cvm-experiments",
+    "url": "https://github.com/ayman-stat/cvm-experiments",
     "results": [
       {
         "metric": "Logistic holdout AUC",
@@ -258,7 +258,7 @@ export const projects: Project[] = [
       "Power BI"
     ],
     "status": "Public data science case study",
-    "url": "https://github.com/ayman-stat/powerbi-telecom-churn-value",
+    "url": "https://github.com/ayman-stat/telecom-churn-value",
     "results": [
       {
         "metric": "Subscribers",
@@ -292,7 +292,7 @@ export const projects: Project[] = [
       "Power BI"
     ],
     "status": "Public data science case study",
-    "url": "https://github.com/ayman-stat/powerbi-card-portfolio-risk",
+    "url": "https://github.com/ayman-stat/card-portfolio-risk",
     "results": [
       {
         "metric": "Cardholders",
@@ -326,7 +326,7 @@ export const projects: Project[] = [
       "Power BI"
     ],
     "status": "Public data science case study",
-    "url": "https://github.com/ayman-stat/powerbi-retail-network",
+    "url": "https://github.com/ayman-stat/retail-network",
     "results": [
       {
         "metric": "Stores",
@@ -360,7 +360,7 @@ export const projects: Project[] = [
       "Power BI"
     ],
     "status": "Public data science case study",
-    "url": "https://github.com/ayman-stat/powerbi-bank-campaign-strategy",
+    "url": "https://github.com/ayman-stat/bank-campaign-strategy",
     "results": [
       {
         "metric": "Historical contacts",
@@ -394,7 +394,7 @@ export const projects: Project[] = [
       "Power BI"
     ],
     "status": "Public data science case study",
-    "url": "https://github.com/ayman-stat/powerbi-olist-marketplace",
+    "url": "https://github.com/ayman-stat/olist-marketplace",
     "results": [
       {
         "metric": "Historical orders",
