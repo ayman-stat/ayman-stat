@@ -26,9 +26,11 @@ Employer results above are professional experience, not metrics from the public 
 | **Part-time contract** | 10-20 hours a week (Cairo evenings, with Gulf overlap) for analytics, experiment design or statistical review, without a full-time hire. | [Contract work](https://mohamedaymanstat.vercel.app/hire#contract) · [Email](mailto:mohammed.ayman.stat@gmail.com) |
 | **Scoped project** | Customer analytics audits, Power BI builds, and research statistics (methodology review and defensible analysis). | [Consulting services](https://mohamedaymanstat.vercel.app/services) · [Upwork](https://www.upwork.com/freelancers/~014329e93fb9620b00) |
 
-## Open-source tool
+## Open-source and production-style projects
 
 **[experiment-stats](https://github.com/ayman-stat/experiment-stats)**: a small Python package for reading out A/B tests and holdout programs: sample ratio check, sample size and minimum detectable effect, lift with confidence intervals, CUPED, always-valid p-values for checking a test daily, and Benjamini-Hochberg across many programs. Its tests prove the statistics by simulation (false-positive rate, interval coverage, the cost of peeking). Worked example on the public Hillstrom e-mail experiment.
+
+**[churn-scoring-service](https://github.com/ayman-stat/churn-scoring-service)**: a churn model run the way a production team would run it, on two years of public online-retail orders. It starts with an exploratory analysis and a model choice made against baselines on months the model never saw (AUC 0.77-0.80, 0.05-0.06 above a recency rule). The model ships as a small JSON file behind a FastAPI service in Docker, with MLflow tracking, drift monitoring and a retraining rule tested by replaying six months of operations.
 
 ## Selected public case studies
 
@@ -59,6 +61,7 @@ Six independent projects using public datasets. Each pairs a code-generated Powe
 | Analytics engineering | SQL, Microsoft Fabric, Power Query, Power BI, DAX, PBIP, TMDL, PBIR, governed semantic models |
 | Applied AI | Amazon Bedrock knowledge bases and Claude-based assistants grounded in governed KPIs |
 | Engineering assurance | Git, regression tests, CI, reproducibility, model cards, architecture documentation |
+| Model serving and monitoring | FastAPI, Docker, MLflow tracking and registry, drift monitoring (PSI), backtested retraining rules |
 
 ## How I approach data science
 
