@@ -73,8 +73,7 @@ export const socialLinks = {
   github: 'https://github.com/ayman-stat',
   upwork: 'https://www.upwork.com/freelancers/~014329e93fb9620b00',
   email: 'mohammed.ayman.stat@gmail.com',
-  phone: '+201060060292',
-  whatsapp: 'https://wa.me/201060060292?text=Freelance%20or%20data%20science%20opportunity',
+  contact: 'https://mohamedaymanstat.vercel.app/hire',
 }
 
 export const hero = {
@@ -87,7 +86,7 @@ export const hero = {
   cta: {
     primary: { text: 'View Use Cases', href: '#projects' },
     secondary: { text: 'View CV', href: '#cv' },
-    connect: { text: 'WhatsApp', href: socialLinks.whatsapp },
+    connect: { text: 'Contact', href: socialLinks.contact },
   },
 }
 
@@ -106,7 +105,7 @@ export const experiences: Experience[] = [
     company: 'Leejam Sports Company',
     logo: '/logos/leejam.png',
     logoAlt: 'Leejam Sports Company logo',
-    role: 'Lead Data Analyst',
+    role: 'Senior Data Scientist',
     period: 'Apr 2025 - Present',
     location: 'Saudi Arabia',
     achievements: [
@@ -128,8 +127,8 @@ export const experiences: Experience[] = [
     company: 'IDH',
     logo: '/logos/idh.png',
     logoAlt: 'IDH logo',
-    role: 'Data Scientist Supervisor, Consultant',
-    period: 'May 2024 - Present',
+    role: 'Data Scientist Supervisor',
+    period: 'May 2024 - Mar 2026',
     location: 'Consultant',
     achievements: [
       'Design machine learning and analytics solutions for operational forecasting, performance monitoring, and business optimization.',
@@ -150,7 +149,7 @@ export const experiences: Experience[] = [
     logo: '/logos/credit-agricole-egypt.png',
     logoAlt: 'Credit Agricole Egypt logo',
     role: 'Data Analytics Officer',
-    period: 'Jul 2023 - Apr 2024',
+    period: 'Jul 2023 - May 2024',
     location: 'Cairo, Egypt',
     achievements: [
       'Automated Retail Risk reporting pipelines, improving efficiency by 40% and reducing manual reporting errors.',
@@ -171,7 +170,7 @@ export const experiences: Experience[] = [
     logo: '/logos/huawei.png',
     logoAlt: 'Huawei logo',
     role: 'Data Analyst',
-    period: 'Jan 2022 - Jun 2023',
+    period: 'Jan 2022 - Jul 2023',
     location: 'Cairo, Egypt',
     achievements: [
       'Managed Egypt incentive-calculation analytics for telecom dealers and operators.',

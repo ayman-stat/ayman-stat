@@ -105,13 +105,13 @@ export default function HeroSection() {
                 <Github size={20} className="md:w-6 md:h-6" />
               </motion.a>
               <motion.a
-                href={socialLinks.whatsapp}
+                href={socialLinks.contact}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2.5 md:p-3 bg-slate-dark/50 backdrop-blur-sm border border-slate-700 rounded-lg text-slate-300 hover:text-cyber-lime hover:border-cyber-lime transition-colors"
                 whileHover={{ scale: 1.1, rotate: 0 }}
                 whileTap={{ scale: 0.9 }}
-                aria-label="WhatsApp"
+                aria-label="Contact"
               >
                 <MessageCircle size={20} className="md:w-6 md:h-6" />
               </motion.a>

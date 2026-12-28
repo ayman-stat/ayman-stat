@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Linkedin, Briefcase, Mail, MapPin, Clock, Phone, Github } from 'lucide-react'
+import { Linkedin, Briefcase, Mail, MapPin, Clock, Github } from 'lucide-react'
 import { socialLinks, hero } from '@/data'
 import Link from 'next/link'
 import GradientText from '@/components/shared/GradientText'
@@ -127,15 +127,6 @@ export default function Footer() {
               <li className="flex items-center gap-2 text-slate-400">
                 <MapPin className="w-3 h-3 sm:w-4 sm:h-4 text-cyber-lime flex-shrink-0" />
                 <span>Cairo, Egypt</span>
-              </li>
-              <li className="flex items-center gap-2 text-slate-400">
-                <Phone className="w-3 h-3 sm:w-4 sm:h-4 text-cyber-lime flex-shrink-0" />
-                <a
-                  href={`tel:${socialLinks.phone}`}
-                  className="hover:text-cyber-lime transition-colors"
-                >
-                  {socialLinks.phone}
-                </a>
               </li>
               <li className="flex items-center gap-2 text-slate-400">
                 <Clock className="w-3 h-3 sm:w-4 sm:h-4 text-cyber-lime flex-shrink-0" />
