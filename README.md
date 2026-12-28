@@ -49,7 +49,7 @@ Six business problems, each with notebooks, a model card, automated tests and a 
 | :--- | :--- |
 | Experimentation and statistics | A/B testing, holdouts, uplift modelling, causal inference, R, statsmodels |
 | Machine learning | Python, scikit-learn, LightGBM, SHAP, churn, propensity, credit risk, forecasting |
-| Models in production | FastAPI, Docker, MLflow, drift monitoring, GitHub Actions |
+| Model serving and monitoring | FastAPI, Docker, MLflow, drift monitoring, GitHub Actions |
 | Data and BI | SQL, Microsoft Fabric, Power BI, DAX |
 | Applied AI | Amazon Bedrock knowledge bases, assistants grounded in agreed KPI definitions |
 
